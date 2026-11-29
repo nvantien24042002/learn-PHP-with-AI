@@ -19,8 +19,12 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         $error = "Vui lòng nhập đầy đủ tên đăng nhập và mật khẩu.";
     } else {
         // 2. Tìm user theo username
-        $safe_username = escape_string($username);
-        $user = db_fetch_row("SELECT id, username, password FROM users WHERE username = '{$safe_username}' LIMIT 1");
+        $stmt = mysqli_prepare($conn, "SELECT id, username, password FROM users WHERE username = ? LIMIT 1");
+        mysqli_stmt_bind_param($stmt, "s", $username);
+        mysqli_stmt_execute($stmt);
+        $result = mysqli_stmt_get_result($stmt);
+        $user   = mysqli_fetch_assoc($result);
+        mysqli_stmt_close($stmt);
 
         // 3. Kiểm tra mật khẩu
         if ($user && password_verify($password, $user["password"])) {

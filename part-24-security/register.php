@@ -22,8 +22,12 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     // 3. Kiểm tra username đã tồn tại chưa
     if (empty($errors)) {
-        $safe_username = escape_string($username);
-        $count = db_num_rows("SELECT id FROM users WHERE username = '{$safe_username}'");
+        $stmt = mysqli_prepare($conn, "SELECT id FROM users WHERE username = ? LIMIT 1");
+        mysqli_stmt_bind_param($stmt, "s", $username);
+        mysqli_stmt_execute($stmt);
+        $result = mysqli_stmt_get_result($stmt);
+        $count  = mysqli_num_rows($result);
+        mysqli_stmt_close($stmt);
 
         if ($count > 0) {
             $errors["username"] = "Tên đăng nhập đã tồn tại.";
