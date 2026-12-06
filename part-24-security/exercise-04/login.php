@@ -49,6 +49,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
             // 5. Kiểm tra mật khẩu
             if ($user && password_verify($password, $user["password"])) {
+                // 🆕 Đăng nhập đúng → xóa các lần sai cũ của tài khoản này
+                $stmt = mysqli_prepare($conn, "DELETE FROM login_attempts WHERE username = ?");
+                mysqli_stmt_bind_param($stmt, "s", $safe_name);
+                mysqli_stmt_execute($stmt);
+                mysqli_stmt_close($stmt);
                 session_regenerate_id(true);
                 $_SESSION["user"] = [
                     "id"       => $user["id"],
