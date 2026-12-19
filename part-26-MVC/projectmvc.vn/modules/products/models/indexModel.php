@@ -6,18 +6,15 @@ function get_list_products() {
 function insert_product($data){
     return db_insert('products',$data);
 }
-function addAction() {
-    if (!empty($_POST)) {
-        $data = array(
-            'name' => $_POST['name'],
-            'price' => $_POST['price'],
-            'num_stock' => $_POST['num_stock']
-        )
-        insert_product($data)
-        header('Location: ' . base_url('?mod=products&controller=index&action=index'));
-        exit;
-    } else {
-        load_view('add');
-    }
+function get_product_by_id($id) {
+    $id = (int)$id;
+    $item = db_fetch_row("SELECT * FROM `products` WHERE `product_id` = {$id}");
+    return $item;
+}
+
+function update_product($id, $data) {
+    $id = (int)$id;
+    $where = "product_id = {$id}";
+    return db_update('products', $data, $where);
 }
 ?>
