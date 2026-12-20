@@ -25,7 +25,7 @@
                         ?>
                         <tr>
                             <td><?php echo $t; ?></td>
-                            <td><?php echo $product['name'] ?></td>
+                            <td><?php echo htmlspecialchars($product['name']); ?></td>
                             <td><?php echo currency_format($product['price']); ?></td>
                             <td><?php echo $product['num_stock'] ?></td>
                             <td>
