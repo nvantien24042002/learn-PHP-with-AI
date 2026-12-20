@@ -28,6 +28,9 @@
                             <td><?php echo $product['name'] ?></td>
                             <td><?php echo currency_format($product['price']); ?></td>
                             <td><?php echo $product['num_stock'] ?></td>
+                            <td>
+                                    <a href="?mod=products&controller=index&action=edit&id=<?php echo $product['product_id'] ?>">Sửa</a> | <a href="?mod=products&controller=index&action=delete&id=<?php echo $product['product_id'] ?>">Xóa</a>
+                            </td>
                         </tr>
                         <?php
                     }

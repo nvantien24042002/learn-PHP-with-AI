@@ -41,4 +41,10 @@ function editAction() {
         load_view('edit', $data);
     }
 }
+function deleteAction() {
+    $id = $_GET['id'];
+    delete_product($id);
+    header('Location: ' . base_url('?mod=products&controller=index&action=index'));
+    exit;
+}
 ?>
