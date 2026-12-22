@@ -31,4 +31,11 @@ function get_user_by_remember_token($token){
     $user = db_fetch_row($sql);
     return $user;
 }
+function clear_remember_token($user_id){
+    $user_id = (int) $user_id;
+    $data = [
+        'remember_token' => NULL,
+    ];
+    return db_update('users', $data, "`id` = {$user_id}");
+}
 ?>
