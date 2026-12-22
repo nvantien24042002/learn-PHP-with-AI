@@ -18,4 +18,11 @@ function get_user_by_username($username){
     }
     return $user;
 }
+function set_remember_token($user_id,$token){
+    $user_id = (int) $user_id;
+    $data = [
+        'remember_token' => $token,
+    ];
+    return db_update('users', $data, "`id` = {$user_id}");
+}
 ?>
