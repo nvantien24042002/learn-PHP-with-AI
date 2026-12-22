@@ -32,7 +32,7 @@ $autoload['lib'] = array();
  */
 
 
-$autoload['helper'] = array('data','url');
+$autoload['helper'] = array('data','url','session');
 
 
 
