@@ -27,7 +27,10 @@ if(isset($_POST['btn-login'])){
             $_SESSION['is_login'] = true;
             $_SESSION['user_login'] = $username;
             if (isset($_POST['remember_me'])) {
-                setcookie('remember_me', $username, time() + 3600, "/");
+                $user = get_user_by_username($id)
+                $token = bin2hex(random_bytes(32));
+                set_remember_token($user,$token)
+                setcookie('remember_me', $token, time() + 3600, "/");
             }
             redirect_to("?page=home");
         }
