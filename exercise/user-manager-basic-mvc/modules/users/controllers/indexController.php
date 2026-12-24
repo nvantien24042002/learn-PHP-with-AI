@@ -40,4 +40,23 @@ function indexAction(){
         load_view('index');   
     }
 }
+function welcomeAction() {
+    $username = user_login();
+    $user = get_user_by_username($username);
+    $data['user'] = $user;
+    load_view('welcome', $data);
+}
+
+function logoutAction() {
+    $username = user_login();                     
+    $user = get_user_by_username($username);                        
+    clear_remember_token($user['id']);  
+
+    session_unset();
+    session_destroy();
+    setcookie('remember_me', '', time() - 3600, '/');
+
+    header('Location: ' . base_url('?mod=user&controller=index&action=index'));
+    exit;
+}
 ?>
