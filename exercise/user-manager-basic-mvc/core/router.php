@@ -7,6 +7,7 @@ if (file_exists($request_path)) {
     require $request_path;
 } else {
     echo "Không tìm thấy:$request_path ";
+    exit;
 }
 $is_public_page = (get_module() == 'user' && (get_action() == 'index' || get_action() == 'logout'));
 if (!is_login() && !$is_public_page) {

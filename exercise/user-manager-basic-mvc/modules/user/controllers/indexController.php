@@ -48,6 +48,10 @@ function welcomeAction() {
 }
 
 function logoutAction() {
+    if (!is_login()) {
+        header('Location: ' . base_url('?mod=user&controller=index&action=index'));
+        exit;
+    }
     $username = user_login();                     
     $user = get_user_by_username($username);                        
     clear_remember_token($user['id']);  
