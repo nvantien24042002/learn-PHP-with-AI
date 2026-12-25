@@ -11,4 +11,18 @@ function user_login() {
     }
     return false;
 }
+
+function restore_session_from_cookie() {
+    if (is_login() || empty($_COOKIE['remember_me'])) {
+        return;
+    }
+
+    $token = $_COOKIE['remember_me'];
+    $user = get_user_by_remember_token($token);                    
+
+    if (is_array($user)) {                       
+        $_SESSION['is_login'] = true;
+        $_SESSION['user_login'] = $user['fullname']; 
+    }
+}
 ?>
