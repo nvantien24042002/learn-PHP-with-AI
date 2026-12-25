@@ -38,7 +38,7 @@ if (is_array($autoload)) {
 //
 //connect db
 db_connect($db);
-
+restore_session_from_cookie();
 require COREPATH . DIRECTORY_SEPARATOR . 'router.php';
 
 
