@@ -22,7 +22,7 @@ function restore_session_from_cookie() {
 
     if (is_array($user)) {                       
         $_SESSION['is_login'] = true;
-        $_SESSION['user_login'] = $user['fullname']; 
+        $_SESSION['user_login'] = $user['user_login']; 
     }
 }
 ?>
