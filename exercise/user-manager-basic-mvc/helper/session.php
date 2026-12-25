@@ -11,7 +11,12 @@ function user_login() {
     }
     return false;
 }
-
+function get_user_by_remember_token($token){
+    $token = escape_string($token);
+    $sql = "SELECT * FROM `users` WHERE `remember_token` = '{$token}' LIMIT 1";
+    $user = db_fetch_row($sql);
+    return $user;
+}
 function restore_session_from_cookie() {
     if (is_login() || empty($_COOKIE['remember_me'])) {
         return;
