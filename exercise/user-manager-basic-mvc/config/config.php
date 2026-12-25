@@ -13,7 +13,7 @@
 
 $config['base_url'] = "http://localhost/learn-PHP-with-AI/exercise/user-manager-basic-mvc/";
 
-$config['default_module'] = 'users';
+$config['default_module'] = 'user';
 $config['default_controller'] = 'index';
 $config['default_action'] = 'index';
 
