@@ -14,7 +14,7 @@ function get_controller() {
 function get_module() {
     global $config;
     $module = isset($_GET['mod']) ? $_GET['mod'] : $config['default_module'];
-    return $module;
+    return $module; 
 }
 
 //get Action name
