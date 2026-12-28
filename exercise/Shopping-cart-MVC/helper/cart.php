@@ -57,12 +57,11 @@ const MAX_QTY_PER_ITEM = 99;
         }
     }
     function delete_cart_item($id){
-        if (!empty($id)) {
-            unset($_SESSION['cart']['buy'][$id]);
-            update_infor_cart();
-        }else{
-            unset($_SESSION['cart']['buy']);
+        if (!isset($_SESSION['cart']['buy'][$id])) {
+            return;
         }
+        unset($_SESSION['cart']['buy'][$id]);
+        update_infor_cart();
     }
     function delete_cart() {
         if (isset($_SESSION['cart'])) {

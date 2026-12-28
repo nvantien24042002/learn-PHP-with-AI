@@ -11,3 +11,10 @@
   khiến cửa hàng nhận đơn không thể giao.
 - **Cách sửa:** Trong `add_cart()`, kiểm tra `$qty` sau khi đã cộng thêm 1,
   nếu vượt `MAX_QTY_PER_ITEM` thì dừng và không lưu vào giỏ.
+  ## 3. Xóa nhầm cả giỏ hàng khi thiếu id
+- **Lỗi:** Khi `$id` rỗng, `delete_cart_item()` xóa toàn bộ giỏ hàng
+  và không tính lại tổng tiền.
+- **Vì sao nguy hiểm:** Khách chỉ cần mở một đường link thiếu id là mất hết
+  sản phẩm đã chọn, trong khi tổng tiền vẫn hiện số cũ.
+- **Cách sửa:** Kiểm tra sản phẩm có trong giỏ không, nếu không thì dừng hàm
+  và giữ nguyên giỏ hàng.
