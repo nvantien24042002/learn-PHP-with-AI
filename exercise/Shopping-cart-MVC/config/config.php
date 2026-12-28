@@ -11,7 +11,7 @@
  * 
  */
 
-$config['base_url'] = "http://localhost/learn-PHP-with-AI/part-26-MVC/projectmvc.vn/";
+$config['base_url'] = "http://localhost/learn-PHP-with-AI/exercise/Shopping-cart-MVC/";
 
 $config['default_module'] = 'home';
 $config['default_controller'] = 'index';
