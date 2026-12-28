@@ -23,7 +23,7 @@
                                 </tr>
                             </thead>
                             <tbody>
-                                    <?php foreach ($data['cart_item'] as $item) { ?>
+                                    <?php foreach ($cart_item as $item) { ?>
                                         <tr>
                                             <td>
                                                 <?php echo $item['code']; ?>
@@ -70,7 +70,7 @@
                                 <tr>
                                     <td colspan="7">
                                         <div class="clearfix">
-                                            <p id="total-price" class="fl-right">Tổng giá: <span><?php echo format_price($data['total']) ?></span></p>
+                                            <p id="total-price" class="fl-right">Tổng giá: <span><?php echo format_price($total) ?></span></p>
                                         </div>
                                     </td>
                                 </tr>

@@ -51,7 +51,7 @@ const MAX_QTY_PER_ITEM = 99;
         }
         return 0;
     }
-    function (){
+    function get_total_cart(){
         if (isset($_SESSION['cart'])) {
             return $_SESSION['cart']['info']['total'];
         }
