@@ -10,7 +10,7 @@
         <?php if (!empty($cart_item)) { ?>
             <div class="section" id="info-cart-wp">
                 <div class="section-detail table-responsive">
-                    <form action="?mod=cart&controller=index&action=update_cart" method="post">
+                    <form action="?mod=cart&controller=index&action=update" method="post">
                         <table class="table">
                             <thead>
                                 <tr>
