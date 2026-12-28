@@ -23,7 +23,7 @@
             <div id="container">
                 <div id="header-wp" class="clearfix">
                     <div class="wp-inner">
-                        <a href="?mod=home&act=main" title="" id="logo" class="fl-left">NUOC DA STORE</a>
+                        <a href="?mod=home&controller=index&action=index" title="" id="logo" class="fl-left">NUOC DA STORE</a>
                         <div id="btn-respon" class="fl-right"><i class="fa fa-bars" aria-hidden="true"></i></div>
                         <div id="cart-wp" class="fl-right">
                             <a href="?mod=cart&act=show" title="" id="btn-cart">
