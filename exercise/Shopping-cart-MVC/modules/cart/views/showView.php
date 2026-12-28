@@ -7,7 +7,7 @@
         </div>
     </div>
     <div id="wrapper" class="wp-inner clearfix">
-        <?php if (!empty($list_buy)) { ?>
+        <?php if (!empty($cart_item)) { ?>
             <div class="section" id="info-cart-wp">
                 <div class="section-detail table-responsive">
                     <form action="?mod=cart&act=update_cart" method="post">
