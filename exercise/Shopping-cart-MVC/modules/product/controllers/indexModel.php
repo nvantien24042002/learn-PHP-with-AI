@@ -9,6 +9,8 @@ function showAction(){
     // B1 : Gọi hàm lấy danh sách giỏ hàng 
     $list = get_list_buy_cart();
     $data['cart_item'] = $list;
+    $data['total'] = get_total_cart();
+    $data['num_order'] = get_num_order_cart();
     load_view('show',$data);
 }
 function updateAction(){
