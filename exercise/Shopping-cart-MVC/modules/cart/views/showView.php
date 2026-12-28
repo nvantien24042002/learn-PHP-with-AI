@@ -10,7 +10,7 @@
         <?php if (!empty($cart_item)) { ?>
             <div class="section" id="info-cart-wp">
                 <div class="section-detail table-responsive">
-                    <form action="?mod=cart&act=update_cart" method="post">
+                    <form action="?mod=product&controller=index&action=update_cart" method="post">
                         <table class="table">
                             <thead>
                                 <tr>
@@ -80,7 +80,7 @@
                                             <div class="fl-right">
                                                 <input type="submit" id="update-cart" name="btn_update_cart" value="Cập nhật giỏ hàng">
                                                 <!-- <a href="" title="" id="">Cập nhật giỏ hàng</a> -->
-                                                <a href="?mod=cart&act=checkout" title="" id="checkout-cart">Thanh toán</a>
+                                                <a href="?mod=order&controller=index&action=checkout" title="" id="checkout-cart">Thanh toán</a>
                                             </div>
                                         </div>
                                     </td>
@@ -97,7 +97,7 @@
             <div class="section-detail">
                 <p class="title">Click vào <span>“Cập nhật giỏ hàng”</span> để cập nhật số lượng. Nhập vào số lượng <span>0</span> để xóa sản phẩm khỏi giỏ hàng. Nhấn vào thanh toán để hoàn tất mua hàng.</p>
                 <a href="?page=home" title="" id="buy-more">Mua tiếp</a><br/>
-                <a href="?mod=cart&act=delete_all" title="" id="delete-cart">Xóa giỏ hàng</a>
+                <a href="?mod=order&controller=index&action=delete_all" title="" id="delete-cart">Xóa giỏ hàng</a>
             </div>
         </div>
     </div>
