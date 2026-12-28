@@ -45,4 +45,25 @@
             return $_SESSION['cart']['info']['total'];
         }
     }
+    function delete_cart_item($id){
+        if (!empty($id)) {
+            unset($_SESSION['cart']['buy'][$id]);
+            update_infor_cart();
+        }else{
+            unset($_SESSION['cart']['buy']);
+        }
+    }
+    function delete_cart() {
+        if (isset($_SESSION['cart'])) {
+            unset($_SESSION['cart']['buy']);
+        }
+        update_infor_cart();
+    }
+    function update_cart($qty) {
+        foreach ($qty as $id => $new_qty) {
+            $_SESSION['cart']['buy'][$id]['qty'] = $new_qty;
+            $_SESSION['cart']['buy'][$id]['sub_total'] = $new_qty * $_SESSION['cart']['buy'][$id]['price'];
+        }
+        update_infor_cart();
+    }
 ?>
