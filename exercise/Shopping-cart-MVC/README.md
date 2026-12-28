@@ -19,5 +19,5 @@ Dự án này là hệ thống bán hàng có giỏ hàng, được chuyển đ�
 - `cart`: addAction (thêm 1 sản phẩm vào giỏ hàng), showAction (hiển thị giỏ hang hiện tại), updateAction (Cập nhật số lượng sản phẩm trong giỏ), delete_itemAction (xóa 1 sản phẩm ra khỏi giỏ hàng), delete_allAction (xóa toàn bộ giỏ hàng)
 - `order`: checkoutAction (hiển thị form nhập thông tin khách hàng), saveAction (lưu đơn hàng vào DB và gửi email xác nhận)
 - `page`: hiển thị nội dung trang tĩnh (giới thiệu, liên hệ)
-**Ghi chú kiến trúc**: Các hàm trong model của modules cart được đặt ở Helper (không phải Model) vì các hàm này có thể được gọi ở các modules khác nhau trong toàn bộ dự án.
+**Ghi chú kiến trúc**: Các hàm xử lý sản phẩm, danh mục và giỏ hàng được đặt ở Helper (không phải Model) vì các hàm này có thể được gọi ở các modules khác nhau trong toàn bộ dự án.
 
