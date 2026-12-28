@@ -19,4 +19,15 @@ function updateAction(){
     header('Location: ' . base_url('?mod=cart&controller=index&action=show'));
     exit;
 }
+function delete_itemAction(){
+    $id = (int) $_GET['id'];
+    delete_cart_item($id);
+    header('Location: ' . base_url('?mod=cart&controller=index&action=show'));
+    exit;
+}
+function delete_allAction(){
+    delete_cart();
+    header('Location: ' . base_url('?mod=cart&controller=index&action=show'));
+    exit;
+}
 ?>
