@@ -5,7 +5,7 @@
 </div>
 </div>
 <div id="menu-respon">
-    <a href="?page=home" title="" class="logo">Vietsoz Shop</a>
+    <a href="?mod=home&controller=index&action=index" title="" class="logo">Vietsoz Shop</a>
     <div id="menu-respon-wp">
         <ul class="" id="main-menu-respon">
             <li class="">
@@ -15,10 +15,10 @@
                 <a href="?mod=page&controller=index&action=detail&id=1" title="Giới thiệu">Giới thiệu</a>
             </li>
             <li>
-                <a href="?mod=product&act=list_by_cat&cat_id=2" title="">Macbook</a>
+                <a href="?mod=product&controller=index&action=list_buy_cat&id=1cat_id=2" title="">Macbook</a>
             </li>
             <li>
-                <a href="?mod=product&act=list_by_cat&cat_id=1" title="">Điện thoại</a>
+                <a href="?mod=product&controller=index&action=list_buy_cat&id=1cat_id=1" title="">Điện thoại</a>
             </li>
             <li>
                 <a href="?mod=page&controller=index&action=detail&id=1" title="Liên hệ">Liên hệ</a>
