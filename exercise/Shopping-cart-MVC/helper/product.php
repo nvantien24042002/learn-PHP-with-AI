@@ -7,6 +7,9 @@ function get_list_product_by_cat_id($cat_id){
 function get_product_by_id($id){
     $id = (int) $id;
     $sql = "SELECT * FROM `products` WHERE `id` = {$id}";
-    return db_fetch_row($sql);
+    $item = db_fetch_row($sql);
+    $item['url'] = "?mod=product&controller=index&action=detail&id={$item['id']    }";
+    $item['url_add_cart'] = "?mod=cart&controller=index&action=add&id={$item['id']}";
+    return $item;
 }
 ?>
