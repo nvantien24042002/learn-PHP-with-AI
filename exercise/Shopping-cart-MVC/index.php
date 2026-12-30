@@ -12,7 +12,7 @@ define('APPPATH', $app_path);
  * --------------------------------------------------------------------
  * core path
  * --------------------------------------------------------------------
- */
+ */ 
 $core_folder = 'core';
 define('COREPATH', APPPATH.DIRECTORY_SEPARATOR.$core_folder);
 
