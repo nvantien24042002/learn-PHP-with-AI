@@ -1,4 +1,4 @@
 <?php
-function format_price($number, $suffix = 'đ'){
-    return number_format($number).$suffix;
+function format_price($number){
+    return number_format($number);
 }
