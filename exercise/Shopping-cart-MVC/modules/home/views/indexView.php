@@ -44,7 +44,7 @@
                             </a>
 
                             <p class="price">
-                                <?php echo format_price($item['price']); ?>đ
+                                <?php echo format_price($item['price']); ?>
                             </p>
                         </li>
                             <?php } ?>

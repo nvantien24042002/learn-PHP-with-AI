@@ -56,7 +56,7 @@
                                                 >
                                             </td>
                                             <td class="sub-total">
-                                                <?php echo format_price($item['sub_total']); ?>đ
+                                                <?php echo format_price($item['sub_total']); ?>
                                             </td>
                                             <td>
                                                 <a href="<?php echo $item['url_delete_cart'] ?>" title="" class="del-product">

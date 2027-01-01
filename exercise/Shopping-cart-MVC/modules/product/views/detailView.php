@@ -19,7 +19,7 @@ get_header();
                         </h3>
                         <!-- Product Price -->
                         <p class="price">
-                            <?php echo format_price($product_detail['price']); ?>đ
+                            <?php echo format_price($product_detail['price']); ?>
                         </p>
                         <!-- Product Code -->
                         <p class="product-code">
