@@ -27,6 +27,7 @@ $email = Array(
     'smtp_timeout' => '7',
     'mailtype' => 'html',
     'charset' => 'UTF-8'
+    'from_name' => 'NUOC DA STORE',
 );
 
 
