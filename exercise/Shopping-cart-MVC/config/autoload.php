@@ -32,7 +32,7 @@ $autoload['lib'] = array();
  */
 
 
-$autoload['helper'] = array('data','url','product','data');
+$autoload['helper'] = array('cart','page','url','product','data');
 
 
 
